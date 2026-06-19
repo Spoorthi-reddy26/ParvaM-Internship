@@ -16,4 +16,6 @@ public interface StudentService {
     void deleteStudent(Long id);
 
     List<Student> searchStudents(String keyword);
+    
+    Student findByEmail(String email);
 }

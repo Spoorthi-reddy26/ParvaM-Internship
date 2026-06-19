@@ -56,4 +56,9 @@ public class StudentServiceImpl implements StudentService {
     public List<Student> searchStudents(String keyword) {
         return studentRepository.findByNameContainingIgnoreCase(keyword);
     }
+    
+    @Override
+    public Student findByEmail(String email) {
+        return studentRepository.findByEmail(email);
+    }
 }

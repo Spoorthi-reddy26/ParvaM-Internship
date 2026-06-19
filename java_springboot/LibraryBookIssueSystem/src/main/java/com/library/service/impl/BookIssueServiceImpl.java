@@ -86,6 +86,6 @@ public class BookIssueServiceImpl implements BookIssueService {
     }
     @Override
     public List<BookIssue> getIssuesByStudentEmail(String email) {
-        return bookIssueRepository.findByStudentEmail(email);
+        return bookIssueRepository.findByStudent_Email(email);
     }
 }

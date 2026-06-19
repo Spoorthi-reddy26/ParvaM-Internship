@@ -10,7 +10,7 @@ public interface BookIssueRepository extends JpaRepository<BookIssue, Long> {
 
     List<BookIssue> findByStudentId(Long studentId);
 
-    List<BookIssue> findByStudentEmail(String email);
+    List<BookIssue> findByStudent_Email(String email);
 
     @Query("SELECT b FROM BookIssue b WHERE b.returnDate IS NULL AND b.dueDate < CURRENT_DATE")
     List<BookIssue> findOverdueBooks();

@@ -30,6 +30,16 @@ public class Student {
     private Integer year;
 
     private String status;
+    
+    private String profileImage;
+
+	public String getProfileImage() {
+		return profileImage;
+	}
+
+	public void setProfileImage(String profileImage) {
+		this.profileImage = profileImage;
+	}
 
 	public Long getId() {
 		return id;
